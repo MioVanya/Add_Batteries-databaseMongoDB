@@ -1,4 +1,4 @@
-const PORT = 7777;
+const PORT = process.env.PORT || 7777;
 
 let express = require('express');
 
